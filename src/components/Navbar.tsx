@@ -34,7 +34,7 @@ export function Navbar({ currentRoute, onNavigate }: NavbarProps) {
 
   return (
     <header className={`sticky top-0 z-40 w-full bg-white transition-shadow duration-200 ${scrolled ? 'shadow-md' : 'shadow-sm'}`}>
-      <div className="mx-auto grid h-24 max-w-[1440px] grid-cols-[1fr_auto] items-center gap-6 px-5 sm:px-8 lg:grid-cols-[1fr_auto_1fr] lg:px-12">
+      <div className="mx-auto grid h-16 lg:h-20 max-w-[1440px] grid-cols-[1fr_auto] items-center gap-6 px-5 sm:px-8 lg:grid-cols-[1fr_auto_1fr] lg:px-12">
         <a href="#/" onClick={(e) => { e.preventDefault(); handleGo('/'); }} className="inline-flex shrink-0 items-center gap-3 justify-self-start whitespace-nowrap">
           <BrandLogo size="sm" variant="blue-on-white" />
           <span className="font-display text-2xl font-bold tracking-tight text-[#003E53] lg:text-[28px]">
