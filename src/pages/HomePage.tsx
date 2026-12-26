@@ -106,8 +106,7 @@ export function HomePage({ onNavigate, onSelectProduct }: HomePageProps) {
 
             <h1
               className="text-balance mt-4 font-display font-bold leading-[1.12] tracking-tight text-white sm:mt-5 sm:leading-[1.08]"
-              style={{ fontSize: 'clamp(1.85rem, 4.4vw, 3.65rem)' }}
-            >
+              style={{ fontSize: 'clamp(2.75rem, 11vw, 3.65rem)' }}     >
               <span className="block text-[#17DBEC]">Setuz</span>
               <span className="block">The Group of Manufacturers</span>
             </h1>
