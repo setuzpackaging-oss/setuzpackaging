@@ -38,7 +38,7 @@ export function Navbar({ currentRoute, onNavigate }: NavbarProps) {
         <a href="#/" onClick={(e) => { e.preventDefault(); handleGo('/'); }} className="inline-flex shrink-0 items-center gap-3 justify-self-start whitespace-nowrap">
           <BrandLogo size="sm" variant="blue-on-white" />
           <span className="font-display text-2xl font-bold tracking-tight text-[#003E53] lg:text-[28px]">
-            Setuz<span className="text-[#00B8CC]">Packaging</span>
+            Setuz<span className="text-[#00B8CC]"> Packaging</span>
           </span>
         </a>
 
