@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  /* Petrol Teal & Bright Cyan palette matched to reference screenshot & updated products */
+  --color-petrol-950: #002D3C;
+  --color-petrol-900: #2A4A56;
+  --color-petrol-800: #003E53;
+  --color-petrol-700: #3D6B77;
+  --color-aqua-500: #008B9E;
+  --color-aqua-400: #17DBEC;
+  --color-aqua-200: #7CEBF5;
+  --color-aqua-100: #EDF5F7;
+  --color-aqua-50: #F4F8F9;
+
+  --color-canvas: #FFFFFF;
+  --color-surface: #F4F8F9;
+  --color-ink: #0D2B36;
+  --color-ink-muted: #4B6470;
+  --color-hairline: #D1E0E4;
+
+  --font-display: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html, body {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button, a {
+    cursor: pointer;
+    -webkit-tap-highlight-color: rgba(23, 219, 236, 0.16);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-aqua-500);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

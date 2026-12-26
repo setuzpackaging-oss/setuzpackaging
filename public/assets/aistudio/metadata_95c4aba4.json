@@ -1,0 +1,6 @@
+{
+  "name": "Sahyadri Pack",
+  "description": "Responsive frontend website for Sahyadri Pack, a packaging manufacturer offering corrugated boxes, mono cartons, pouches, labels, and custom packaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

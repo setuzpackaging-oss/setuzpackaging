@@ -1,0 +1,6 @@
+{
+  "name": "SetuzPackaging",
+  "description": "End-to-end B2B printing and packaging solutions by SetuzPackaging — corrugated boxes, e-fluted cartons, mono cartons, flexible pouches, labels, and custom rigid packaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
