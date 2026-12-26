@@ -218,7 +218,7 @@ export const PRODUCTS: ProductItem[] = [
     shortDesc: 'Food-grade laminated stand-up pouches, zipper packs, and nitrogen-flush barrier rolls.',
     description:
       'Multi-layer barrier laminates designed to lock in aroma, extend shelf life, and resist moisture and oxygen ingress. Built for automated FFS roll-stock lines as well as pre-formed stand-up gusset, flat-bottom, and spout pouches.',
-    image: '/assets/aistudio/img3_cb5d2754.jpg',
+    image: '/assets/aistudio/img_3_cb5d2754.jpg',
     imageBg: 'bg-white',
     imagePosition: 'object-[50%_70%]',
     modalImageFit: 'contain',
