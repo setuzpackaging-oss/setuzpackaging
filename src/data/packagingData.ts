@@ -364,6 +364,23 @@ export const INDUSTRIES: IndustryItem[] = [
     ],
   },
   {
+  id: 'cafe',
+  name: 'Cafes',
+  summary:
+    'Premium packaging for coffee, bakery and cafe brands, from cups and sleeves to takeaway boxes and pouches.',
+  compliance: 'Food-safe, grease-resistant materials',
+  solutions: [
+    'Custom printed coffee cups and sleeves',
+    'Takeaway boxes, bags and wrapping sheets',
+    'Coffee pouches with degassing valves',
+    'Stickers, labels and loyalty cards',
+  ],
+  metrics: [
+    { label: 'Print Quality', value: 'High-definition' },
+    { label: 'Material', value: 'Food-safe' },
+  ],
+},
+  {
     id: 'pharma',
     name: 'Pharmaceuticals',
     summary:

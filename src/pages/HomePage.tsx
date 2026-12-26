@@ -340,7 +340,7 @@ export function HomePage({ onNavigate, onSelectProduct }: HomePageProps) {
                 Industries We Serve
               </p>
               <h2 className="text-balance mt-2 font-display text-3xl font-bold tracking-tight text-white sm:text-4xl">
-                Five sectors engineered for compliance
+                Six sectors engineered for compliance
               </h2>
             </div>
             <button
