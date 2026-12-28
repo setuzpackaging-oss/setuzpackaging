@@ -23,7 +23,9 @@ const VALID_ROUTES: PageRoute[] = [
 ];
 
 function parseHashRoute(): PageRoute {
-  const raw = window.location.hash.replace(/^#/, '') || '/';
+  const fromPath = window.location.pathname.replace(/\/+$/, '');
+  const fromHash = window.location.hash.replace(/^#/, '');
+  const raw = fromPath || fromHash || '/';
   const cleaned = raw.startsWith('/') ? raw : `/${raw}`;
   return VALID_ROUTES.includes(cleaned as PageRoute)
     ? (cleaned as PageRoute)
@@ -31,13 +33,13 @@ function parseHashRoute(): PageRoute {
 }
 
 const ROUTE_TITLES: Record<PageRoute, string> = {
-  '/': 'SetuzPackaging — From Concept to Creation',
-  '/about': 'About Us — SetuzPackaging',
-  '/products': 'Products & Solutions — SetuzPackaging',
-  '/infrastructure': 'Infrastructure & Machinery — SetuzPackaging',
-  '/industries': 'Industries We Serve — SetuzPackaging',
-  '/clients': 'Our Clients — SetuzPackaging',
-  '/contact': 'Contact & Quote — SetuzPackaging',
+  '/': 'SetuzPackaging - From Concept to Creation',
+  '/about': 'About Us - SetuzPackaging',
+  '/products': 'Products & Solutions - SetuzPackaging',
+  '/infrastructure': 'Infrastructure & Machinery - SetuzPackaging',
+  '/industries': 'Industries We Serve - SetuzPackaging',
+  '/clients': 'Our Clients - SetuzPackaging',
+  '/contact': 'Contact & Quote - SetuzPackaging',
 };
 
 export default function App() {
@@ -49,12 +51,12 @@ export default function App() {
   );
 
   useEffect(() => {
-    const onHashChange = () => {
+    const onPopState = () => {
       setRoute(parseHashRoute());
       window.scrollTo({ top: 0, behavior: 'auto' });
     };
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
   }, []);
 
   useEffect(() => {
@@ -73,12 +75,10 @@ export default function App() {
         setQuoteProductTitle(options.quoteProduct);
       }
       setSelectedProduct(null);
-      const targetHash = `#${nextRoute}`;
-      if (window.location.hash !== targetHash) {
-        window.location.hash = targetHash;
-      } else {
-        setRoute(nextRoute);
+      if (window.location.pathname !== nextRoute) {
+        window.history.pushState(null, '', nextRoute);
       }
+      setRoute(nextRoute);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     },
     []
